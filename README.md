@@ -1,9 +1,7 @@
 # EXPERIMENT--01-ALP-FOR-8086
-## Name :MOHAMED NIZAMUDDIN A
-## Roll no :212224040194
-## Date of experiment :30/11/2026
-
-
+## Name : MOHAMED NIZAMUDDIN A
+## Roll no : 212224040194
+## Date of experiment : 30.11.2026
 
 
 
@@ -76,79 +74,120 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
 ## Programs for arithmetic  operations (16 bit)
-```
+ADD:
+~~~
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+add ax,bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
+SUBTRACT:
+~~~
+Org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+sub ax,bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
 
-Mov AL,74H
-MOV BL,69H
-ADD AL,BL
-HLT
-
-Mov AL,74H
-MOV BL,69H
-SUB AL,BL
-HLT
-
-org 100h
-Mov AL,74H
-MOV BL,69H
-MUL BL
-HLT
-ret
-
-MOV AL,68H
-MOV BL,18H
-DIV BL
-HLT
-
-```
-
-
+MULTIPLY:
+~~~
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+mul bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
+DIVIDE:
+~~~
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+div bx
+Mov [1200h], ax
+Mov [1202h], dx
+hlt
+~~~
 ## Output  
 
-<img width="1917" height="1078" alt="Screenshot 2026-10-30 183806" src="https://github.com/user-attachments/assets/df0e657a-a9ac-41cd-b8b4-e99ff7d40690" />
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 105147" src="https://github.com/user-attachments/assets/6db5962b-1eac-4842-9733-cd9bdc0cfd59" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-10-30 183834" src="https://github.com/user-attachments/assets/16915f2f-7b0f-4e0d-b177-f96c407fed4f" />
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 104926" src="https://github.com/user-attachments/assets/ae4a4bcb-e6dd-46d3-a856-9ac1360b3bc0" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-10-30 183901" src="https://github.com/user-attachments/assets/35eee0df-715d-4fd8-a3e4-dda42ea8dee0" />
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 104728" src="https://github.com/user-attachments/assets/40dc9461-d54d-489e-9d78-913335bf2909" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-10-30 183926" src="https://github.com/user-attachments/assets/df92f5c4-5e31-47eb-9bc9-21c4f7a84394" />
+<img width="1920" height="1080" alt="Screenshot 2026-11-05 104529" src="https://github.com/user-attachments/assets/8e2fd97e-32f6-4322-bad1-126e4e6cf0a7" />
 
 
 ## Programs for logical  operations (16 bit)
 
-```
-MOV AL,33H
-MOV BL,44H
-AND AL,BL
+AND:
+~~~
+ORG 100H
+MOV AX,[1100H ]
+MOU BX,[1102H]
+AND AX, BX
+MOV [1200H], AX
 HLT
+~~~
+OR:
+~~~
+ORG 100H
 
-MOV AL,45H
-MOV BL,66H
-OR AL,BL
-HLT
+MOV AX, [1100H ]
+MOU BX, [1102H]
+OR AX, BX
+MOU [1200H], AX
 
-MOV AL,65H
-NOT AL
 HLT
+~~~
+XOR:
+~~~
+ORG 100H
 
-MOV AL,66H
-MOV BL,77H
-XOR AL,BL
+MOV AX, [1100H ]
+MOU BX, [1102H]
+XOR AX, BX
+MOV [1200H], AX
+
 HLT
-```
+~~~
+NOT:
+~~~
+ORG 100H
+
+MOU AX, [1100H]
+NOT AX
+MOV [1200H], AX
+
+HLT
+~~~
 ## Output  
 
-<img width="1917" height="1077" alt="Screenshot 2026-10-30 183951" src="https://github.com/user-attachments/assets/f085d884-0e6c-4c89-a7b1-e63c225a2e91" />
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141336" src="https://github.com/user-attachments/assets/77eea7f7-bad2-49fb-aef5-7a79246de309" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-10-30 184012" src="https://github.com/user-attachments/assets/8ffd7986-3106-423c-ad66-cd1b8f52617a" />
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141507" src="https://github.com/user-attachments/assets/2dbdd97d-d8da-46a0-8be2-847274220d68" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-10-30 184035" src="https://github.com/user-attachments/assets/7f57200a-ad62-44d9-9a52-9aea7b6247d4" />
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141559" src="https://github.com/user-attachments/assets/7f3b7053-24c6-4569-8926-12957f12d9a0" />
 
-
+<img width="1920" height="1020" alt="Screenshot 2026-11-05 141752" src="https://github.com/user-attachments/assets/87d37c2c-a732-46cf-a842-6a69db320f6c" />
 
 ## Result :
- 
 
-The execution of ALP on fundamental arithmetic and logical operations is successfully completed.
+Thus, The Programs are executed successfully
+
+
+
+
+
+
+
 
 
