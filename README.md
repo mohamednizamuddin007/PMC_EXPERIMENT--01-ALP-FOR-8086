@@ -124,6 +124,7 @@ hlt
 <img width="1920" height="1020" alt="Screenshot 2026-11-05 104728" src="https://github.com/user-attachments/assets/40dc9461-d54d-489e-9d78-913335bf2909" />
 
 <img width="1920" height="1080" alt="Screenshot 2026-11-05 104529" src="https://github.com/user-attachments/assets/8e2fd97e-32f6-4322-bad1-126e4e6cf0a7" />
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/e56ccae7-e41f-4eab-b0ef-c9158866302b" />
 
 
 ## Programs for logical  operations (16 bit)
