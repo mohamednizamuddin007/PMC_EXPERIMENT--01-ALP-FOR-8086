@@ -179,6 +179,8 @@ HLT
 <img width="1920" height="1020" alt="Screenshot 2026-11-05 141559" src="https://github.com/user-attachments/assets/7f3b7053-24c6-4569-8926-12957f12d9a0" />
 
 <img width="1920" height="1020" alt="Screenshot 2026-11-05 141752" src="https://github.com/user-attachments/assets/87d37c2c-a732-46cf-a842-6a69db320f6c" />
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/e19a603e-845d-49dc-b0c0-d24e8771d28b" />
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/3fac1bb2-32fa-4eec-b340-ce2900bb3bd8" />
 
 ## Result :
 
